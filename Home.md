@@ -2,7 +2,7 @@
 
 **Weaving Scattered Persian Cultural Heritage into a Linked Knowledge Graph**
 
-**GitHub Repository:** [github.com/MehranDHN/IIICollection](https://github.com/MehranDHN/IIICollection)
+**GitHub Repository:** [github.com/MehranDHN/IIIFCollection](https://github.com/MehranDHN/IIICollection)
 
 ---
 
@@ -54,11 +54,11 @@ This slide addresses the central problem the project solves: **cultural fragment
 
 **Goal of IIIFDexir:** Digitally reassemble these dispersed pieces into meaningful, queryable wholes while preserving provenance and context.
 
-![The Fragmentation of Cultural Memory](https://raw.githubusercontent.com/MehranDHN/IIIFCollection/blob/master/wiki_slides/IIIFDexir_Semantic_Unification_-_Slide_2.jpg)
+![The Fragmentation of Cultural Memory](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/IIIFDexir_Semantic_Unification_-_Slide_2.jpg)
 
 ---
 
-## Slide 3: The Semantic Glue â€“ The IIIFDexir Interoperability Stack
+## The IIIFDexir Interoperability Stack
 
 IIIFDexir acts as a **dynamic catalog**, adhering strictly to **LOUD/FAIR** concepts to ensure machine readability while remaining human-usable via standard viewers like **Mirador**.
 
@@ -83,9 +83,11 @@ This layered "semantic glue" ensures that IIIFDexir is:
 - Semantically rich and extensible
 - Usable by both humans (via viewers) and machines (via APIs and SPARQL)
 
+![The IIIFDexir Interoperability Stack](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/IIIFDexir_Semantic_Unification_-_Slide_3.jpg)
+
 ---
 
-## Slide 4: Structural Logic â€“ Two Approaches to Unification
+## Two Approaches to Unification
 
 IIIFDexir categorizes resources structurally to balance **historical reunification** with **topical exploration**.
 
@@ -105,7 +107,7 @@ Some researchers want to reconstruct *what was once together* (provenance-based)
 
 ---
 
-## Slide 5: The Ontological Core â€“ Mapping the Knowledge Graph
+## Mapping the Knowledge Graph
 
 The underlying **RDF ontology** (implemented in Turtle format) anchors every digital resource to creators, typologies, physical characteristics, and external vocabularies.
 
@@ -124,6 +126,8 @@ The underlying **RDF ontology** (implemented in Turtle format) anchors every dig
 | `mdhn:canvasCount`            | Integer count                            | Data Property                   |
 
 This ontology provides a strong, extensible foundation for semantic search, reasoning, and data integration.
+
+![Mapping the Knowledge Graph](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/IIIFDexir_Semantic_Unification_-_Slide_5.jpg)
 
 ---
 
