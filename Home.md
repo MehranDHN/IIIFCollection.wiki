@@ -35,7 +35,7 @@ The hero visual features a classic Persian miniature painting (likely from a man
 
 **Core Message:** Technology should serve culture â€” making fragmented history whole again through intelligent linking.
 
-![The Architecture of Unification](https://raw.githubusercontent.com/MehranDHN/IIIFCollection/blob/master/wiki_slides/IIIFDexir_Semantic_Unification_-_Slide_1.jpg)
+![The Architecture of Unification](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/IIIFDexir_Semantic_Unification_-_Slide_1.jpg)
 
 ---
 
