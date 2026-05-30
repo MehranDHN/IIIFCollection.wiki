@@ -182,7 +182,7 @@ IIIFDexir does not operate in isolation. It programmatically extends and reconci
 
 This multi-vocabulary approach ensures high-precision categorization and seamless linking with the broader semantic web.
 
-![Semantic Enrichment via Controlled Vocabularies](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/IIIFDexir_Semantic_Unification_-_Slide_8.jpg)
+![Semantic Enrichment via Controlled Vocabularies](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/IIIFDexir_Semantic_Unification_-_Slide_7.jpg)
 
 ---
 
