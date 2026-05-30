@@ -105,6 +105,8 @@ IIIFDexir categorizes resources structurally to balance **historical reunificati
 **Why both approaches?**  
 Some researchers want to reconstruct *what was once together* (provenance-based). Others want to explore *what belongs together thematically*. IIIFDexir supports both.
 
+![Two Approaches to Unification](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/IIIFDexir_Semantic_Unification_-_Slide_4.jpg)
+
 ---
 
 ## Mapping the Knowledge Graph
@@ -131,7 +133,7 @@ This ontology provides a strong, extensible foundation for semantic search, reas
 
 ---
 
-## Slide 6: From Linked Data to Formal Reasoning (FOL)
+## From Linked Data to Formal Reasoning (FOL)
 
 To enable **formal reasoning** and integration with automated theorem provers (such as Vampire or E Prover), the RDF ontology is translated into **First-Order Logic (FOL)** axioms using universal quantifiers for strict type enforcement.
 
@@ -155,9 +157,11 @@ To enable **formal reasoning** and integration with automated theorem provers (s
 
 This formal layer allows logical consistency checking, automated inference, and deeper integration with symbolic AI systems.
 
+![From Linked Data to Formal Reasoning](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/IIIFDexir_Semantic_Unification_-_Slide_6.jpg)
+
 ---
 
-## Slide 7: Semantic Enrichment via Controlled Vocabularies
+## Semantic Enrichment via Controlled Vocabularies
 
 IIIFDexir does not operate in isolation. It programmatically extends and reconciles its data against major global controlled vocabularies for precision and interoperability.
 
@@ -180,9 +184,11 @@ IIIFDexir does not operate in isolation. It programmatically extends and reconci
 
 This multi-vocabulary approach ensures high-precision categorization and seamless linking with the broader semantic web.
 
+![Semantic Enrichment via Controlled Vocabularies](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/IIIFDexir_Semantic_Unification_-_Slide_8.jpg)
+
 ---
 
-## Slide 8: The Agential Network â€“ Integrating FHKKB
+## The Agential Network, Integrating FHKKB
 
 Agential data goes far beyond simple string names. By embedding the **Family History Knowledge Base (FHKKB)**, creators and subjects become fully modeled semantic entities within a rich genealogical matrix.
 
@@ -196,9 +202,11 @@ Agential data goes far beyond simple string names. By embedding the **Family His
 
 **Power:** Researchers can now ask questions like â€œWhich artists were patronized by relatives of Naser al-Din Shah?â€ or trace artistic lineages across generations.
 
+![The Agential Network, Integrating FHKKB](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/IIIFDexir_Semantic_Unification_-_Slide_8.jpg)
+
 ---
 
-## Slide 9: Precision Targeting â€“ The Content State API
+## Precision Targeting, The Content State API
 
 The **IIIF Content State API** enables standard viewers (such as Theseus) to bypass the root manifest and directly target highly specific regions of an image on a particular canvas.
 
@@ -214,9 +222,11 @@ The **IIIF Content State API** enables standard viewers (such as Theseus) to byp
 
 This is especially valuable for detailed art-historical and paleographic study of Persian miniatures.
 
+![Precision Targeting, The Content State API](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/IIIFDexir_Semantic_Unification_-_Slide_9.jpg)
+
 ---
 
-## Slide 10: The Curation Engine â€“ On-the-Fly Manifest Generator
+## The Curation Engine, On-the-Fly Manifest Generator
 
 A flexible **Python script** dynamically combines selected canvases from disparate physical manifests into a single, locally hosted IIIF Presentation API (2.0 or 3.0) manifest.
 
@@ -237,9 +247,11 @@ A flexible **Python script** dynamically combines selected canvases from dispara
 - Thematic exhibitions (e.g., â€œAll known depictions of a specific storyâ€)
 - Custom teaching sets or research corpora
 
+![The Curation Engine, On-the-Fly Manifest Generator](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/IIIFDexir_Semantic_Unification_-_Slide_10.jpg)
+
 ---
 
-## Slide 11: Interrogating the Graph â€“ SPARQL Capabilities
+## Interrogating the Graph, SPARQL Capabilities
 
 Transforming disparate collections into a unified ontology makes complex, multi-dimensional queries instantaneous and powerful.
 
@@ -258,9 +270,11 @@ Transforming disparate collections into a unified ontology makes complex, multi-
 
 The knowledge graph becomes a true research instrument.
 
+![Interrogating the Graph, SPARQL Capabilities](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/IIIFDexir_Semantic_Unification_-_Slide_11.jpg)
+
 ---
 
-## Slide 12: The Ecosystem Workflow â€“ From Access to Insight
+## The Ecosystem Workflow, From Access to Insight
 
 Building, enriching, and using the IIIFDexir Knowledge Graph follows a clear, repeatable pipeline:
 
@@ -286,6 +300,8 @@ The project welcomes contributions from:
 - Scholars of Persian art, history, and manuscripts
 - IIIF community members
 
+![The Ecosystem Workflow, From Access to Insight](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/IIIFDexir_Semantic_Unification_-_Slide_12.jpg)
+
 ---
 
 ## Technical Stack Summary
@@ -301,6 +317,9 @@ The project welcomes contributions from:
 | Triplestore              | Ontotext GraphDB (or compatible)                  |
 | Viewers & Clients        | Mirador, OpenSeadragon, Theseus                   |
 | Curation                 | Custom Python engine                              |
+
+
+![Technical Stack Summary](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/IIIFDexir_Semantic_Unification_-_Slide_13.jpg)
 
 ---
 
@@ -325,9 +344,9 @@ This Wiki page was created based on the slide deck **IIIFDexir_Semantic_Unificat
 - **NotebookLM** â€” slide analysis and initial summarization support.
 
 **Project Creator:** Mehran DHN  
-**Repository:** [github.com/MehranDHN/IIICollection](https://github.com/MehranDHN/IIICollection)
+**Repository:** [github.com/MehranDHN/IIIFCollection](https://github.com/MehranDHN/IIIFCollection)
 
-*Persian heritage deserves to be whole again â€” digitally united, semantically rich, and openly accessible.*
+*Persian heritage deserves to be whole again digitally united, semantically rich, and openly accessible.*
 
 ---
 
