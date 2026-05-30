@@ -8,32 +8,30 @@
 
 ## Introduction
 
-IIIFDexir is an innovative project that unifies fragmented Persian cultural heritage â€” including manuscripts, folios, paintings, ceramics, textiles, and other artifacts dispersed across global institutions â€” into a cohesive, machine-readable, and human-usable **linked knowledge graph**.
+IIIFDexir is an innovative project that unifies fragmented Persian cultural heritage â€” including manuscripts, folios, paintings, ceramics, textiles, and other artifacts dispersed across global institutions into a cohesive, machine-readable, and human-usable **linked knowledge graph** aka **Linked Open Usable Data(LOUD)**.
 
 By combining:
 - The **International Image Interoperability Framework (IIIF)**
 - **Linked Open Usable Data (LOUD)** and **FAIR** principles
-- Rich **RDF ontologies**
-- Formal logic reasoning
-- Controlled vocabularies (Getty AAT/TGN, LCSH, Wikidata, etc.)
+- Rich **RDF/OWL ontologies**
+- Formal logic reasoning/inferring
+- Controlled vocabularies (Getty AAT/TGN, LCSH, LCTGM, Wikidata, etc.)
 - A custom **Family History Knowledge Base (FHKKB)** integration
 
-...the project transforms scattered cultural memory into a living, queryable digital ecosystem for researchers, curators, and the public.
-
-This Wiki documents the architecture and capabilities of IIIFDexir, based on the project's official slide deck.
-
+...
+the project transforms scattered digital cultural memory into a living, machine consumable, queryable ecosystem for researchers, curators, and the public.
 ---
 
 ## The Architecture of Unification
 
 **Title:** The Architecture of Unification  
-**Subtitle:** Weaving Scattered Persian Cultural Heritage into a Linked Knowledge Graph
+**Subtitle:** Weaving Scattered Persian Digital Cultural Heritage into a Linked Knowledge Graph
 
-The opening slide presents the project's vision: bridging the aesthetic beauty of traditional Persian art with cutting-edge semantic technologies. 
+The opening section presents the project's vision: bridging the aesthetic beauty of traditional Persian art with cutting-edge semantic technologies. 
 
 The hero visual features a classic Persian miniature painting (likely from a manuscript) overlaid with a glowing, interconnected knowledge graph network. Nodes and edges in cyan and red dynamically link elements of the artwork to digital concepts, symbolizing the unification of heritage and data.
 
-**Core Message:** Technology should serve culture â€” making fragmented history whole again through intelligent linking.
+**Core Message:** Technology should serve culture, making fragmented history whole again through intelligent linking.
 
 ![The Architecture of Unification](https://raw.githubusercontent.com/MehranDHN/Mehrandhn/refs/heads/master/assets/IIIFDexir_Semantic_Unification_-_Slide_1.jpg)
 
@@ -41,9 +39,9 @@ The hero visual features a classic Persian miniature painting (likely from a man
 
 ## The Fragmentation of Cultural Memory
 
-Over centuries, Persian manuscripts, folios, and artifacts have been dispersed across global institutions. A single volume may have its cover in London, its opening flyleaf in New York, and its core folios in Tehran.
+Over centuries, Persian manuscripts, folios, photographs, maps and artifacts have been dispersed across global institutions. A single volume may have its cover in London, its opening flyleaf in New York, and its core folios in Tehran.
 
-This slide addresses the central problem the project solves: **cultural fragmentation**.
+This section addresses the central problem the project solves: **cultural fragmentation**.
 
 **Key Points:**
 - Historical dispersion due to wars, trade, colonialism, private collections, and institutional acquisitions.
@@ -95,12 +93,12 @@ IIIFDexir categorizes resources structurally to balance **historical reunificati
 - **Purpose:** Integrate scattered digital resources unified by *historical significance*, not necessarily by subject.
 - **Use Case:** Reassembling a dismantled manuscript from multiple global institutions (e.g., cover from one library, specific folios from another).
 - **Mechanism:** Uses the custom property `mdhn:partOf` to link fragments back to their original whole.
-- Visual metaphor: Multiple institutions pointing arrows toward a central glowing orb.
+- **Visual metaphor:** Multiple institutions pointing arrows toward a central glowing orb.
 
 ### 2. Resource Collections (`mdhn:ResourceCollection`)
 - **Purpose:** Organize resources by specific subjects with full hierarchical IIIF capabilities.
 - **Use Case:** Exploring â€œPersian Architectureâ€ â†’ branching into â€œSafavid Eraâ€ sub-collections and individual Manifests.
-- Visual: Clean hierarchical tree diagram.
+- **Visual:* Clean hierarchical tree diagram.
 
 **Why both approaches?**  
 Some researchers want to reconstruct *what was once together* (provenance-based). Others want to explore *what belongs together thematically*. IIIFDexir supports both.
@@ -135,11 +133,11 @@ This ontology provides a strong, extensible foundation for semantic search, reas
 
 ## From Linked Data to Formal Reasoning (FOL)
 
-To enable **formal reasoning** and integration with automated theorem provers (such as Vampire or E Prover), the RDF ontology is translated into **First-Order Logic (FOL)** axioms using universal quantifiers for strict type enforcement.
+To enable **formal reasoning** and integration with automated theorem proves (such as Vampire or E Prover), the RDF ontology is translated into **First-Order Logic (FOL)** axioms using universal quantifiers for strict type enforcement.
 
 ### Classes as Unary Predicates
-- `ResourceCollection(x)` â€” True if `x` is a collection.
-- `DigitalResource(x)` â€” True if `x` is a IIIF Manifest.
+- `ResourceCollection(x)` -> True if `x` is a collection.
+- `DigitalResource(x)` -> True if `x` is a IIIF Manifest.
 
 ### Properties as Binary Predicates
 
@@ -163,7 +161,7 @@ This formal layer allows logical consistency checking, automated inference, and 
 
 ## Semantic Enrichment via Controlled Vocabularies
 
-IIIFDexir does not operate in isolation. It programmatically extends and reconciles its data against major global controlled vocabularies for precision and interoperability.
+IIIFDexir does not operate in isolation. It programmatically extends and reconciles its data against major global controlled vocabularies and authorized knowledge bases for precision and interoperability.
 
 **Integrated Vocabularies:**
 
@@ -179,7 +177,7 @@ IIIFDexir does not operate in isolation. It programmatically extends and reconci
 - **Wikidata** (`mdhn:icWikiDataURL`)  
   Iconography and agent data
 
-- **Schema.org**  
+- **Schema.org**  and **SKOS**
   General-purpose entity mapping
 
 This multi-vocabulary approach ensures high-precision categorization and seamless linking with the broader semantic web.
@@ -195,7 +193,7 @@ Agential data goes far beyond simple string names. By embedding the **Family His
 **Key Features:**
 - `mdhn:hasAgential` links a Digital Manifest to structured `mdhn:AgentialInfo` (e.g., â€œNaser al-Din Shah Qajarâ€)
 - Deep integration with FHKKB properties:
-  - `fhkb:hasGrandParent` â†” (`fhkb:hasParent` ; `fhkb:hasFather` ; `fhkb:hasParent`)
+  - `fhkb:hasGrandParent` ., (`fhkb:hasParent` ; `fhkb:hasFather` ; `fhkb:hasParent`)
   - `fhkb:isBrotherOf`
   - `fhkb:hasMother` / `fhkb:hasFather`
 - Typed classes: `fhkb:Man`, `fhkb:Woman`, `fhkb:Sibling`
@@ -278,11 +276,11 @@ The knowledge graph becomes a true research instrument.
 
 Building, enriching, and using the IIIFDexir Knowledge Graph follows a clear, repeatable pipeline:
 
-1. **Access & Retrieve** â€” Standard IIIF viewers pull JSON-LD manifests.
-2. **Parse & Enrich** â€” Extraction engine processes `seeAlso` fields and reconciles terms with controlled vocabularies.
-3. **Graph Construction** â€” JSON-LD is converted into RDF Turtle (`.ttl`) files.
-4. **Database Ingestion** â€” Compiled Turtle files are loaded into a cloud triplestore (e.g., Ontotext GraphDB).
-5. **Analyze & Visualize** â€” SPARQL queries extract insights, generate statistics, and power visualizations.
+1. **Access & Retrieve** ., Standard IIIF viewers pull JSON-LD manifests.
+2. **Parse & Enrich** ., Extraction engine processes `seeAlso` fields and reconciles terms with controlled vocabularies.
+3. **Graph Construction** ., JSON-LD is converted into RDF Turtle (`.ttl`) files.
+4. **Database Ingestion** ., Compiled Turtle files are loaded into a cloud triplestore (e.g., Ontotext GraphDB).
+5. **Analyze & Visualize** ., SPARQL queries extract insights, generate statistics, and power visualizations.
 
 This workflow keeps the graph current, semantically rich, and continuously expanding.
 
@@ -340,8 +338,10 @@ Please open issues or pull requests on the [GitHub repository](https://github.co
 This Wiki page was created based on the slide deck **IIIFDexir_Semantic_Unification.pdf**.
 
 **Generated with assistance from:**
-- **Grok** (built by xAI) â€” content synthesis, structuring, Markdown authoring, and technical clarification.
-- **NotebookLM** â€” slide analysis and initial summarization support.
+- **Grok** (built by xAI) ., content synthesis, structuring, Markdown authoring, and technical clarification.
+- **NotebookLM** ., slide analysis and initial summarization support.
+- **Ontotext GraphDB** ., as Triple store and GraphDB engine.
+- **IIIF** ., International Image Interoperability Framework
 
 **Project Creator:** Mehran DHN  
 **Repository:** [github.com/MehranDHN/IIIFCollection](https://github.com/MehranDHN/IIIFCollection)
